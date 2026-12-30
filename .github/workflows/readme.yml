@@ -1,0 +1,39 @@
+name: Update profile README
+
+on:
+  schedule:
+    - cron: '30 17 * * *'   # daily at 22:30 PKT, after the day's episode is published
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update 240-day progress
+        run: python scripts/update_progress.py
+
+      - name: Latest YouTube videos
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: YOUTUBE
+          feed_list: https://www.youtube.com/feeds/videos.xml?channel_id=UCllTm8YqI1rggjc9kfwqibw
+          max_post_count: 6
+          custom_tags: "channelId:yt:channelId:,videoId:yt:videoId:"
+          template: '<a href="https://www.youtube.com/watch?v=$videoId" title="$title"><img width="32%" src="https://img.youtube.com/vi/$videoId/mqdefault.jpg" alt="$title"></a> '
+          commit_message: 'Update latest videos'
+          committer_username: thecodelens-bot
+          committer_email: 41898282+github-actions[bot]@users.noreply.github.com
+
+      - name: Commit progress
+        run: |
+          git config user.name "thecodelens-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --autostash
+          git add README.md assets/progress.svg
+          git diff --cached --quiet || git commit -m "Update daily progress"
+          git push

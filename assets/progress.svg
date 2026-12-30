@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="262" viewBox="0 0 880 262" role="img" aria-label="Day 1 of 240">
+<style>.t{font:800 26px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#e8edf7}.s{font:15px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#9aa6c0}
+.l{font:600 16px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#e8edf7}.v{font:600 15px Consolas,monospace;fill:#9aa6c0}
+.big{font:800 44px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#ffb020}</style>
+<rect width="880" height="262" rx="18" fill="#0b1426" stroke="#24345a"/>
+<text x="32" y="48" class="t">240-day cloud series</text>
+<text x="32" y="72" class="s">Today: What Is Cloud Computing?</text>
+<text x="848" y="58" text-anchor="end" class="big">Day 1</text>
+<text x="848" y="80" text-anchor="end" class="s">1 of 240 episodes</text>
+<text x="32" y="104" class="l">Cloud Fundamentals</text><rect x="230" y="90" width="560" height="16" rx="8" fill="#1a2847"/><rect x="230" y="90" width="9" height="16" rx="8" fill="#ffb020"/><text x="808" y="104" class="v">1/60</text><text x="32" y="144" class="l">AWS</text><rect x="230" y="130" width="560" height="16" rx="8" fill="#1a2847"/><rect x="230" y="130" width="0" height="16" rx="8" fill="#ff9900"/><text x="808" y="144" class="v">0/60</text><text x="32" y="184" class="l">Microsoft Azure</text><rect x="230" y="170" width="560" height="16" rx="8" fill="#1a2847"/><rect x="230" y="170" width="0" height="16" rx="8" fill="#38bdf8"/><text x="808" y="184" class="v">0/60</text><text x="32" y="224" class="l">Google Cloud</text><rect x="230" y="210" width="560" height="16" rx="8" fill="#1a2847"/><rect x="230" y="210" width="0" height="16" rx="8" fill="#34d399"/><text x="808" y="224" class="v">0/60</text>
+</svg>
